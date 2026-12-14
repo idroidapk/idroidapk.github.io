@@ -1,1 +1,1 @@
-# idroidapk.github.io
+[download idroid apk](https://idroidapk.download/)
